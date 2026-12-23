@@ -286,9 +286,10 @@
 
 // Vaqt = masofa / tezlik.
 
+// 24. a hafta va b sutka necha soat
+
 // using System;
 
-// 24. a hafta va b sutka necha soat
 // Console.Write("Haftani kiriting: ");
 // int a = int.Parse(Console.ReadLine() ?? "0");
 // Console.Write("Kunni kiriting: ");
@@ -337,9 +338,10 @@
 
 // Har safar qoldiq (%) olib, keyingi kichik birlikka o'tamiz. N = 90061 uchun: 1 kun 1 soat 1 minut 1 sekund.
 
+// 28. Uch xonali son raqamlari ko'paytmasi
+
 // using System;
 
-// 28. Uch xonali son raqamlari ko'paytmasi
 // Console.Write("Uch xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
 // int yuz = n / 100;
@@ -347,9 +349,10 @@
 // int bir = n % 10;
 // Console.WriteLine($"Uch xonali sonlar ko'paytmasi: {yuz * on * bir}");
 
+// 29. Aylana uzunligi
+
 // using System;
 
-// 29. Aylana uzunligi
 // Console.Write("Aylananing radiusini kiriting(sm): ");
 // double r = double.Parse(Console.ReadLine() ?? "0");
 // double l = 2 * 3.14 * r;
