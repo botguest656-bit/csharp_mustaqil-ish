@@ -1,5 +1,7 @@
 // 1. Uchta sonning o'rta arifmetigi
 
+// using System;
+
 // Console.Write("a sonini kiriting: ");
 // double a = double.Parse(Console.ReadLine()!);
 // Console.Write("b sonini kiriting: ");
@@ -14,6 +16,8 @@
 
 // 2. Kvadrat perimetri
 
+// using System;
+
 // Console.Write("a tomonni kiriting: ");
 // double a = double.Parse(Console.ReadLine() ?? "0");
 // double P = 4 * a;
@@ -21,6 +25,8 @@
 // Console.WriteLine($"Kvadratning perimetri: {P}");
 
 // 3. To'g'ri to'rtburchak yuzi va perimetri
+
+// using System;
 
 // Console.Write("a tomonni kiriting: ");
 // double a = double.Parse(Console.ReadLine() ?? "0");
@@ -33,6 +39,8 @@
 
 // 4. Kub hajmi va to'la sirti
 
+// using System;
+
 // Console.Write("a tomonni kiriting: ");
 // double a = double.Parse(Console.ReadLine() ?? "0");
 // double V = a * a * a;
@@ -41,6 +49,8 @@
 // Console.WriteLine("Kubning to'la sirti: " + S);
 
 // 5. A→B, B→C, C→A almashtirish
+
+// using System;
 
 // Console.Write("a sonini kiriting: ");
 // int a = int.Parse(Console.ReadLine() ?? "0");
@@ -60,6 +70,8 @@
 
 // 6. Sonning kvadrati
 
+// using System;
+
 // Console.Write("a sonini kiriting: ");
 // double a = double.Parse(Console.ReadLine() ?? "0");
 // Console.WriteLine($"a sonining kvadrati: {a * a}");
@@ -67,6 +79,8 @@
 // 2 → 4, 5 → 25.
 
 // 7. So'mni dollarga o'tkazish
+
+// using System;
 
 // Console.Write("Pul miqdorini kiriting (so'mda): ");
 // double som = double.Parse(Console.ReadLine() ?? "0");
@@ -80,6 +94,8 @@
 
 // 8. To'rt xonali sonning o'nlar va minglar raqamlari ko'paytmasi
 
+// using System;
+
 // Console.Write("To'rt xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
 // int onlar = n / 10 % 10;
@@ -90,6 +106,8 @@
 
 // 9. To'rt xonali sonning o'nlar xonasi
 
+// using System;
+
 // Console.Write("To'rt xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
 // Console.WriteLine($"O'nlar xonasidagi raqam: {n / 10 % 10}");
@@ -97,6 +115,8 @@
 // 1452 → 5, 4789 → 8. Avval /   10 oxirgi raqamni olib tashlaydi (145), keyin % 10 oxirgisini oladi (5).
 
 // 10. a⁷ ni faqat 4 ta ko'paytirish bilan
+
+// using System;
 
 // Console.Write("a sonini kiriting: ");
 // double a = double.Parse(Console.ReadLine() ?? "0");
@@ -110,6 +130,8 @@
 
 // 11. Santimetrni metrga
 
+// using System;
+
 // Console.Write("Uzunlik kiriting(sm): ");
 // double L = double.Parse(Console.ReadLine() ?? "0");
 // Console.WriteLine($"{L / 100}m");
@@ -118,6 +140,8 @@
 
 // 12. Uch xonali sonning yuzlar xonasi
 
+// using System;
+
 // Console.Write("Uch xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
 // Console.WriteLine($"Kiritilgan sonning yuzlar xonasidagi raqami: {n / 100}");
@@ -125,6 +149,8 @@
 // 478 / 100 = 4.
 
 // 13. Chapdan birinchi raqamni o'chirib, o'ng tarafga yozish (478 → 784)
+
+// using System;
 
 // Console.Write("Uch xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
@@ -137,6 +163,8 @@
 
 // 14. Raqamlarni teskari yozish (123 → 321)
 
+// using System;
+
 // Console.Write("Uch xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
 // int yuz = n / 100; // 487 = 4
@@ -146,6 +174,8 @@
 // Console.WriteLine($"Natija: {natija}");
 
 // 15. To'rt xonali son raqamlari ko'paytmasi
+
+// using System;
 
 // Console.Write("To'rt xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
@@ -157,6 +187,8 @@
 
 // 16. Uch xonali son raqamlari yig'indisi
 
+// using System;
+
 // Console.Write("Uch xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
 // int yuz = n / 100;
@@ -166,6 +198,8 @@
 
 // 17. Bayt → to'liq kilobayt
 
+// using System;
+
 // Console.Write("Son kiriting: ");
 // int N = int.Parse(Console.ReadLine() ?? "0");
 // Console.WriteLine($"{N / 1024} kilobayt");
@@ -173,6 +207,8 @@
 // 1 KB = 1024 bayt. int / int kasrni tashlaydi, bizga aynan to'liq kilobayt kerak. N = 3000 uchun javob 2 (2048 bayt to'liq, qolgani to'liq KB emas).
 
 // 18. Sekundni soat va minutga (3662 → 1 soat 1 minut)
+
+// using System;
 
 // Console.Write("Sekundni kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
@@ -183,6 +219,9 @@
 // 3662 / 3600 = 1. Qoldiq 3662 % 3600 = 62 sekund, 62 / 60 = 1 minut. Qolgan 2 sekund masalada so'ralmagan.
 
 // 19. Qo'shimcha o'zgaruvchisiz almashtirish
+
+// using System;
+
 // Console.Write("a sonini kiriting: ");
 // int a = int.Parse(Console.ReadLine() ?? "0");
 // Console.Write("b sonini kiriting: ");
@@ -203,6 +242,9 @@
 // Natija: a=4 va b=3.
 
 // 20. 999 dan katta sonning yuzliklar xonasi (4783 → 7)
+
+// using System;
+
 // Console.Write("To'rt xonali son kirting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
 // Console.WriteLine($"Yuzliklar xonasidagi raqam: {n / 100 % 10}");
@@ -210,6 +252,8 @@
 // 4783 / 100 = 47, 47 % 10 = 7.
 
 // 21. O'ngdan birinchi raqamni o'chirib, chap tarafga yozish (473 → 347)
+
+// using System;
 
 // Console.Write("Uch xonali son kirting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
@@ -219,6 +263,8 @@
 // Console.WriteLine($"Natija: {natija}");
 
 // 22. a sutka va b soat necha minut
+
+// using System;
 
 // Console.Write("Sutkani kiriting: ");
 // int a = int.Parse(Console.ReadLine() ?? "0");
@@ -231,12 +277,16 @@
 
 // 23. S km masofani 7 km/soat bilan
 
+// using System;
+
 // Console.Write("Shahargacham bo'lgan masofani kiriting(km): ");
 // double S = double.Parse(Console.ReadLine() ?? "0");
 // double soat = S / 7;
 // Console.WriteLine($"{soat:F1} soat");
 
 // Vaqt = masofa / tezlik.
+
+// using System;
 
 // 24. a hafta va b sutka necha soat
 // Console.Write("Haftani kiriting: ");
@@ -249,6 +299,8 @@
 // Avval sutkaga (a * 7 + b), keyin soatga (* 24). Tekshiramiz: a=2, b=1 → 15 * 24 = 360 ✓.
 
 // 25. 1.8 GB ni 750 KB/s tezlikda uzatish vaqti
+
+// using System;
 
 // double GB = 1.8;
 // double KB = GB * 1024 * 1024;        // 1887436.8 KB
@@ -265,11 +317,15 @@
 
 // 26. Sekundni soatga
 
+// using System;
+
 // Console.Write("Sekundni kiriting: ");
 // double n = double.Parse(Console.ReadLine() ?? "0");
 // Console.WriteLine($"{n / 3600} soat");
 
 // 27. N sekundni kun, soat, minut, sekundga
+
+// using System;
 
 // Console.Write("Sekundni kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
@@ -281,6 +337,8 @@
 
 // Har safar qoldiq (%) olib, keyingi kichik birlikka o'tamiz. N = 90061 uchun: 1 kun 1 soat 1 minut 1 sekund.
 
+// using System;
+
 // 28. Uch xonali son raqamlari ko'paytmasi
 // Console.Write("Uch xonali son kiriting: ");
 // int n = int.Parse(Console.ReadLine() ?? "0");
@@ -289,6 +347,8 @@
 // int bir = n % 10;
 // Console.WriteLine($"Uch xonali sonlar ko'paytmasi: {yuz * on * bir}");
 
+// using System;
+
 // 29. Aylana uzunligi
 // Console.Write("Aylananing radiusini kiriting(sm): ");
 // double r = double.Parse(Console.ReadLine() ?? "0");
@@ -296,6 +356,8 @@
 // Console.WriteLine($"Aylananing uzunligi: {l}sm");
 
 // 30. KB dan belgilar soni (1 belgi = 2 bayt)
+
+// using System;
 
 // Console.Write("Fayl hajmini kiriting(kb): ");
 // long KB = long.Parse(Console.ReadLine() ?? "0");
