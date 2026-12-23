@@ -1,14 +1,14 @@
 // 1. Uchta sonning o'rta arifmetigi
 
-Console.Write("a sonini kiriting: ");
-double a = double.Parse(Console.ReadLine()!);
-Console.Write("b sonini kiriting: ");
-double b = double.Parse(Console.ReadLine() ?? "0");
-Console.Write("c sonini kiriting: ");
-double c = double.Parse(Console.ReadLine() ?? "0");
+// Console.Write("a sonini kiriting: ");
+// double a = double.Parse(Console.ReadLine()!);
+// Console.Write("b sonini kiriting: ");
+// double b = double.Parse(Console.ReadLine() ?? "0");
+// Console.Write("c sonini kiriting: ");
+// double c = double.Parse(Console.ReadLine() ?? "0");
 
-double o = (a + b + c) / 3;
-Console.WriteLine($"Sonning o'rta arifmetigi: {o:F1}");
+// double o = (a + b + c) / 3;
+// Console.WriteLine($"Sonning o'rta arifmetigi: {o:F1}");
 
 // Qavs shart: qavssiz a + b + c / 3 faqat c ni 3 ga bo'ladi.
 
